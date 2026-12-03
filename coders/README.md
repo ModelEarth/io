@@ -77,7 +77,7 @@ Join in our [weekly Google Meetup on Thursdays @ 7pm ET](https://meet.google.com
 [5. International Trade Javascript, Python (IO)](../../profile/trade/) - Lead Engineer: Gary
 [6. Geo Profiles (Geo)](../../io/template/) - BuildingTransparency.org API
 [7. FeedPlayer and Discord API (React)](../../feed/) <!-- Shreyas and Sravan -->
-[8. MoonShot Challenges (Mars)](https://model.earth/community/projects/)
+[8. MoonShot Challenges (Moon)](https://model.earth/community/projects/)
 <!-- [Python Pipeline](/data-pipeline/timelines/)
 [EarthScape NextJS](/earthscape/app/)  -->
 
